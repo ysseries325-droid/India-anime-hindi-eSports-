@@ -1,0 +1,6 @@
+{
+  "name": "INDIA ANIME HINDI ESPORTS",
+  "description": "Mobile-first competitive esports tournament arena for Free Fire, BGMI, Minecraft, ScarFall 2.0, and multiplayer titles with Anime Coin wallet management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
